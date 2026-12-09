@@ -20,18 +20,20 @@ Web de D'Homes Peluquería: que quien la visite confíe en el sitio y llame para
 
 ## Positioning
 
-Peluquería de caballeros abierta desde 1994 (más de 32 años) en Vilagarcía, dirigida por Nelly Mosteiro: oficio de barbería clásica con técnicas actuales, trato cercano por el nombre, cita previa sin esperas, y servicio a domicilio.
+Peluquería de caballeros abierta desde 1998 (más de 25 años) en Vilagarcía, dirigida por Nelly Mosteiro: oficio de barbería clásica con técnicas actuales, trato cercano por el nombre, cita previa sin esperas, y servicio a domicilio.
 
 ## Operating Context
 
 - Cita previa solo por teléfono (no WhatsApp, no reservas online).
 - Horario de invierno (sep–may) y verano (jun–ago); la web calcula "abierto/cerrado ahora" con hora de Madrid.
-- Dirección: Arzobispo Gelmírez, 7 Bajo, 36600 Vilagarcía de Arousa (Pontevedra). Email: nellymosteiro69@gmail.com.
+- Dirección: Arzobispo Gelmírez, 7 Bajo, 36600 Vilagarcía de Arousa (Pontevedra). Sin correo publicado: el personal de la dueña NO debe aparecer; pendiente crear uno de la peluquería (en las páginas legales pone "pendiente").
 
 ## Capabilities and Constraints
 
 - Servicios: Cabello (corte, marcado, contornos), Barba (arreglo, afeitado a navaja con toalla caliente), Color (tintes, mechas), A domicilio.
 - **No se publican precios** (decisión de la dueña). Precios "a consultar por teléfono".
+- Depilación: cejas, entrecejo, orejas, nariz (piernas NO).
+- Usar "peluquería masculina" (no "de hombres").
 - Acceso para movilidad reducida. Pago con tarjeta y efectivo.
 - Los datos actuales se mantienen; el propietario de la web enviará correcciones puntuales.
 

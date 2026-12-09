@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Peluquería de caballeros en Vilagarcía de Arousa | D'Homes</title>
-<meta name="description" content="Peluquería y barbería de caballeros en Vilagarcía de Arousa desde 1994. Corte, degradados, barba, afeitado, color y depilación. Pide cita: 633 247 464.">
+<meta name="description" content="Peluquería y barbería de caballeros en Vilagarcía de Arousa desde 1998. Corte, degradados, barba, afeitado, color y depilación. Pide cita: 633 247 464.">
 <meta name="theme-color" content="#1e0c0b">
 <meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://dhomes-peluqueria.pages.dev/">
@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="D'Homes Peluquería">
 <meta property="og:url" content="https://dhomes-peluqueria.pages.dev/">
 <meta property="og:title" content="D'Homes Peluquería · Vilagarcía de Arousa">
-<meta property="og:description" content="Peluquería de caballeros desde 1994. Corte, barba, color y depilación con cita previa. Tel. 633 247 464.">
+<meta property="og:description" content="Peluquería de caballeros desde 1998. Corte, barba, color y depilación con cita previa. Tel. 633 247 464.">
 <meta property="og:image" content="https://dhomes-peluqueria.pages.dev/media/compartir.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -40,7 +40,7 @@
   --bg:#1e0c0b;--bg-2:#26100e;--surface:#2e1513;--surface-2:#3a1b18;--wine:#4a201c;
   /* Dorado y crema */
   --gold:#d8bd86;--gold-hi:#ead39f;--gold-lo:#a88a52;
-  --ink:#f3e9d6;--ink-2:#d9c8a8;--muted:#b9a585;
+  --ink:#fbf6ec;--ink-2:#e8dcc4;--muted:#c9b799;
   --line:rgba(216,189,134,.2);--line-2:rgba(216,189,134,.38);
   /* Poste de barbero */
   --pole-r:#b3322c;--pole-w:#f3ead9;--pole-b:#2d5fa8;
@@ -105,7 +105,7 @@ svg.i{width:22px;height:22px;flex:none}
 /* Cabecera */
 header{position:sticky;top:0;z-index:40;background:rgba(30,12,11,.88);backdrop-filter:saturate(1.3) blur(12px);-webkit-backdrop-filter:saturate(1.3) blur(12px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
 .bar{height:var(--head);display:flex;align-items:center;gap:1.5rem}
-.brand{display:flex;flex-direction:column;align-items:center;text-decoration:none;color:var(--gold);margin-right:auto;line-height:1}
+.brand{display:flex;flex-direction:column;align-items:center;text-decoration:none;color:var(--ink);margin-right:auto;line-height:1}
 .brand b{font-family:var(--logo);font-weight:700;font-size:1.55rem;letter-spacing:.05em}
 .brand small{font-family:var(--sans);font-size:.7rem;font-weight:500;letter-spacing:.42em;text-indent:.42em;text-transform:uppercase;color:var(--ink-2);margin-top:.35rem}
 .nav{display:none;gap:1.9rem;align-items:center}
@@ -214,7 +214,7 @@ header.bar-away{opacity:0;pointer-events:none}
 .hero-grid{display:grid;gap:clamp(2.5rem,5vw,4.5rem);align-items:center}
 @media(min-width:900px){.hero-grid{grid-template-columns:1fr 1fr}}
 .hero h1{font-size:clamp(2.75rem,6.6vw,5.2rem);line-height:1.02;letter-spacing:-.02em}
-.hero h1 em{font-style:italic;color:var(--gold)}
+.hero h1 em{font-style:italic;color:var(--gold-hi)}
 .hero .lead{font-size:clamp(1.08rem,1.6vw,1.22rem);color:var(--ink-2);margin:1.5rem 0 2.1rem;max-width:44ch}
 .cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.6rem}
 .cta-row .tel-txt{color:var(--muted);font-size:.95rem}
@@ -306,7 +306,7 @@ header.bar-away{opacity:0;pointer-events:none}
   .svc-pane.pane-text .pane-body h3{grid-column:2;margin:0}
   .svc-pane.pane-text .pane-body p{margin:.9rem 0 1.1rem}
   .svc-pane.pane-text .pane-zones{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:0 0 1.3rem}
-  .svc-pane.pane-text .pane-zones li{flex:0 0 calc((100% - 1rem)/3);text-align:center;font-family:var(--sans);font-size:.95rem;padding:.5rem .3rem;border-radius:999px}
+  .svc-pane.pane-text .pane-zones li{flex:0 0 calc((100% - .5rem)/2);text-align:center;font-family:var(--sans);font-size:.95rem;padding:.5rem .3rem;border-radius:999px}
   .svc-pane.pane-text .pane-body .link{justify-self:start}
 }
 .pane-ph::before{display:none}
@@ -514,7 +514,7 @@ footer{background:var(--bg);padding:2.5rem 0 1.5rem;border-top:1px solid var(--l
 .foot-contact a{text-decoration:none;color:var(--ink-2);transition:color .2s ease;display:inline-flex;align-items:center;gap:.55rem}
 .foot-contact a:hover{color:var(--gold)}
 .foot-contact svg{width:17px;height:17px;color:var(--gold);flex:none}
-.foot-contact .tel{font-family:var(--display);font-size:1.45rem;color:var(--ink)}
+.foot-contact .tel{font-family:var(--sans);font-weight:500;font-size:1.45rem;letter-spacing:.02em;color:var(--ink)}
 .foot-contact span{display:inline-flex;align-items:center;gap:.55rem}
 .foot-map{position:relative;display:block;height:130px;border-radius:var(--r);overflow:hidden;border:1px solid var(--line-2);background:var(--surface)}
 .foot-map{background:repeating-linear-gradient(0deg,transparent 0 30px,rgba(216,189,134,.07) 30px 31px),repeating-linear-gradient(90deg,transparent 0 30px,rgba(216,189,134,.07) 30px 31px),radial-gradient(70% 80% at 30% 40%,#3a1b18,var(--surface))!important}
@@ -638,7 +638,7 @@ footer{background:var(--bg);padding:2.5rem 0 1.5rem;border-top:1px solid var(--l
 .lines li{border-bottom:1px solid var(--line)}
 .lines a{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.35rem 0;text-decoration:none}
 .lines small{display:block;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:.15rem}
-.lines strong{font-family:var(--display);font-weight:400;font-size:clamp(1.6rem,4vw,2.2rem);color:var(--ink);overflow-wrap:anywhere;transition:color .2s ease}
+.lines strong{font-family:var(--sans);font-weight:500;letter-spacing:.02em;font-size:clamp(1.6rem,4vw,2.2rem);color:var(--ink);overflow-wrap:anywhere;transition:color .2s ease}
 .lines .mail strong{font-size:clamp(1.15rem,3vw,1.5rem)}
 .lines svg{width:22px;height:22px;color:var(--gold-lo);transition:transform .3s var(--ease-out),color .2s ease}
 .lines a:hover strong{color:var(--gold)}
@@ -667,15 +667,14 @@ footer{background:var(--bg);padding:2.5rem 0 1.5rem;border-top:1px solid var(--l
   "url": "https://dhomes-peluqueria.pages.dev/",
   "image": ["https://dhomes-peluqueria.pages.dev/media/compartir.jpg", "https://dhomes-peluqueria.pages.dev/media/equipo-dos.webp"],
   "logo": "https://dhomes-peluqueria.pages.dev/icon-512.png",
-  "description": "Peluquería y barbería de caballeros en Vilagarcía de Arousa desde 1994. Corte, degradados, barba, afeitado, color y depilación, con cita previa.",
+  "description": "Peluquería y barbería de caballeros en Vilagarcía de Arousa desde 1998. Corte, degradados, barba, afeitado, color y depilación, con cita previa.",
   "hasMap": "https://www.google.com/maps/search/?api=1&query=Arzobispo+Gelm%C3%ADrez+7+Vilagarc%C3%ADa+de+Arousa",
   "areaServed": "Vilagarcía de Arousa",
   "sameAs": ["https://g.page/r/CTKGDCTnu0CtEBM"],
   "founder": {"@type": "Person", "name": "Nelly Mosteiro"},
   "telephone": "+34633247464",
-  "email": "nellymosteiro69@gmail.com",
   "priceRange": "€€",
-  "foundingDate": "1994",
+  "foundingDate": "1998",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Arzobispo Gelmírez, 7 Bajo",
@@ -752,7 +751,7 @@ footer{background:var(--bg);padding:2.5rem 0 1.5rem;border-top:1px solid var(--l
   <div class="hero">
     <div class="wrap hero-grid">
       <div>
-        <h1 class="rise">Corte y barba con oficio, <em>desde&nbsp;1994.</em></h1>
+        <h1 class="rise">Corte y barba con oficio, <em>desde&nbsp;1998.</em></h1>
         <p class="lead rise d1">Peluquería de caballeros en el centro de Vilagarcía de Arousa. Llámanos para pedir cita o para cualquier consulta.</p>
         <div class="cta-row rise d2">
           <a class="btn btn-cta" href="tel:633247464"><svg class="i"><use href="#i-ph"/></svg>Pedir cita</a>
@@ -774,7 +773,7 @@ footer{background:var(--bg);padding:2.5rem 0 1.5rem;border-top:1px solid var(--l
         <li><svg class="i"><use href="#i-cl"/></svg>Cita previa</li>
         <li><svg class="i"><use href="#i-hm"/></svg>Servicio a domicilio</li>
         <li><svg class="i"><use href="#i-ok"/></svg>Acceso para movilidad reducida</li>
-        <li><svg class="i"><use href="#i-ck"/></svg>Más de 32 años de oficio</li>
+        <li><svg class="i"><use href="#i-ck"/></svg>Más de 25 años de oficio</li>
       </ul>
     </div>
   </div>
@@ -843,7 +842,7 @@ footer{background:var(--bg);padding:2.5rem 0 1.5rem;border-top:1px solid var(--l
               <span class="pane-big-ico" aria-hidden="true"><svg class="i"><use href="#i-tw"/></svg></span>
               <h3>Depilación</h3>
               <p>Rápida y cuidadosa, en las zonas que más se notan.</p>
-              <ul class="pane-zones"><li>Cejas</li><li>Entrecejo</li><li>Orejas</li><li>Nariz</li><li>Piernas</li></ul>
+              <ul class="pane-zones"><li>Cejas</li><li>Entrecejo</li><li>Orejas</li><li>Nariz</li></ul>
               <a class="link" href="#/servicios">Ver detalles<svg class="i"><use href="#i-arrow"/></svg></a>
             </div>
           </div>
@@ -856,12 +855,12 @@ footer{background:var(--bg);padding:2.5rem 0 1.5rem;border-top:1px solid var(--l
     <div class="wrap about about-txtfirst">
       <div class="about-txt">
         <h2 class="h2">Conócenos</h2>
-        <p>D'Homes abrió en 1994 con una idea sencilla: una peluquería de hombres donde se trabaja bien y se trata a cada cliente por su nombre. Al frente está Nelly Mosteiro, que junto a su equipo combina el oficio de siempre con lo que se lleva hoy.</p>
+        <p>D'Homes abrió en 1998 con una idea sencilla: una peluquería masculina donde se trabaja bien y se trata a cada cliente por su nombre. Al frente está Nelly Mosteiro, que junto a su equipo combina el oficio de siempre con lo que se lleva hoy.</p>
         <a class="link" href="#/conocenos">Nuestra historia<svg class="i"><use href="#i-arrow"/></svg></a>
       </div>
       <div class="about-media" data-reveal>
         <figure class="ph r11 nelly-ph"><img src="media/equipo-nelly.webp" alt="Nelly Mosteiro cortando a tijera en D'Homes Peluquería" width="1100" height="1111" loading="lazy" decoding="async"></figure>
-        <div class="seal"><small>Desde</small><b>1994</b></div>
+        <div class="seal"><small>Desde</small><b>1998</b></div>
       </div>
     </div>
   </section>
@@ -1024,7 +1023,7 @@ footer{background:var(--bg);padding:2.5rem 0 1.5rem;border-top:1px solid var(--l
         <article class="panel" id="sv-depi" data-reveal style="--i:1">
           <div class="panel-h"><span class="ico"><svg class="i"><use href="#i-tw"/></svg></span><h2>Depilación</h2><svg class="mark" aria-hidden="true"><use href="#i-tw"/></svg></div>
           <p class="panel-p">Depilación rápida y cuidadosa de las zonas que más se notan.</p>
-          <ul class="zones"><li>Cejas</li><li>Entrecejo</li><li>Orejas</li><li>Nariz</li><li>Piernas</li></ul>
+          <ul class="zones"><li>Cejas</li><li>Entrecejo</li><li>Orejas</li><li>Nariz</li></ul>
         </article>
       </div>
       <div class="home-band" data-reveal>
@@ -1048,12 +1047,12 @@ footer{background:var(--bg);padding:2.5rem 0 1.5rem;border-top:1px solid var(--l
       <div class="about about-page">
         <div class="about-media">
           <figure class="ph duo-ph"><img src="media/equipo-dos.webp" alt="Marcos Paz y Nelly Mosteiro con sus tijeras en D'Homes Peluquería" width="1000" height="1250" loading="lazy" decoding="async"></figure>
-          <div class="seal"><small>Desde</small><b>1994</b></div>
+          <div class="seal"><small>Desde</small><b>1998</b></div>
         </div>
         <div class="about-txt">
           <h2 class="who">Quiénes somos</h2>
-          <p>D'Homes abrió en 1994 en Vilagarcía de Arousa con una idea sencilla: una peluquería de hombres donde se trabaja bien y se trata a cada cliente por su nombre.</p>
-          <p>Al frente está Nelly Mosteiro, que junto a su equipo combina el oficio de la barbería de siempre con las técnicas y tendencias de ahora. Más de treinta años nos han enseñado que cada cabeza es distinta, y que un buen corte empieza por escuchar.</p>
+          <p>D'Homes abrió en 1998 en Vilagarcía de Arousa con una idea sencilla: una peluquería masculina donde se trabaja bien y se trata a cada cliente por su nombre.</p>
+          <p>Al frente está Nelly Mosteiro, que junto a su equipo combina el oficio de la barbería de siempre con las técnicas y tendencias de ahora. Más de veinticinco años nos han enseñado que cada cabeza es distinta, y que un buen corte empieza por escuchar.</p>
           <p>Aquí no hay prisas. Te preguntamos qué buscas, te aconsejamos y te vas con un corte fácil de mantener.</p>
         </div>
       </div>
@@ -1130,18 +1129,17 @@ footer{background:var(--bg);padding:2.5rem 0 1.5rem;border-top:1px solid var(--l
 
 <!-- CONTACTO -->
 <div class="page" data-page="contacto" data-title="Contacto">
-  <div class="ptitle"><div class="wrap"><div class="crumb"><a href="#/">Inicio</a> / Contacto</div><h1>Contacto</h1><p>Llámanos o escríbenos para pedir cita.</p></div></div>
+  <div class="ptitle"><div class="wrap"><div class="crumb"><a href="#/">Inicio</a> / Contacto</div><h1>Contacto</h1><p>Llámanos para pedir cita.</p></div></div>
   <div class="pole" aria-hidden="true"></div>
   <section>
     <div class="wrap contact">
       <div class="contact-intro">
         <h2>Habla con nosotros</h2>
-        <p>Para pedir cita o para cualquier consulta, llámanos o escríbenos. Te atendemos encantados.</p>
+        <p>Para pedir cita o para cualquier consulta, llámanos o pásate por el local. Te atendemos encantados.</p>
       </div>
       <div>
         <ul class="lines">
           <li><a href="tel:633247464"><span><small>Teléfono</small><strong>633 247 464</strong></span><svg class="i"><use href="#i-arrow"/></svg></a></li>
-          <li class="mail"><a href="mailto:nellymosteiro69@gmail.com"><span><small>Correo</small><strong>nellymosteiro69@gmail.com</strong></span><svg class="i"><use href="#i-arrow"/></svg></a></li>
         </ul>
         <p class="addr-block">Arzobispo Gelmírez, 7 Bajo<br>36600 Vilagarcía de Arousa (Pontevedra)</p>
       </div>
@@ -1174,7 +1172,7 @@ footer{background:var(--bg);padding:2.5rem 0 1.5rem;border-top:1px solid var(--l
         <li><b>NIF:</b> XXXXXX</li>
         <li><b>Domicilio:</b> Calle Arzobispo Gelmírez, 7, 36600 Vilagarcía de Arousa (Pontevedra)</li>
         <li><b>Teléfono:</b> 633 247 464</li>
-        <li><b>Correo electrónico:</b> <a href="mailto:nellymosteiro69@gmail.com">nellymosteiro69@gmail.com</a></li>
+        <li><b>Correo electrónico:</b> pendiente</li>
       </ul>
       <h2>2. Objeto</h2>
       <p>Este sitio web ofrece información sobre D'Homes Peluquería, sus servicios, horario y forma de contacto. El acceso y uso del sitio atribuye la condición de usuario e implica la aceptación de este aviso legal.</p>
@@ -1204,10 +1202,10 @@ footer{background:var(--bg);padding:2.5rem 0 1.5rem;border-top:1px solid var(--l
         <li><b>NIF:</b> XXXXXX</li>
         <li><b>Domicilio:</b> Calle Arzobispo Gelmírez, 7, 36600 Vilagarcía de Arousa (Pontevedra)</li>
         <li><b>Teléfono:</b> 633 247 464</li>
-        <li><b>Correo electrónico:</b> <a href="mailto:nellymosteiro69@gmail.com">nellymosteiro69@gmail.com</a></li>
+        <li><b>Correo electrónico:</b> pendiente</li>
       </ul>
       <h2>Qué datos tratamos</h2>
-      <p>Esta web no tiene formularios ni recoge datos personales por sí misma. Solo tratamos los datos que nos facilitas cuando nos llamas o nos escribes por correo: normalmente tu nombre, tu teléfono o correo y los datos de tu cita.</p>
+      <p>Esta web no tiene formularios ni recoge datos personales por sí misma. Solo tratamos los datos que nos facilitas cuando nos llamas o vienes al local: normalmente tu nombre, tu teléfono y los datos de tu cita.</p>
       <h2>Para qué los usamos</h2>
       <p>Para gestionar tus citas, prestarte el servicio, incluido el servicio a domicilio, y responder a tus consultas. No los usamos para enviarte publicidad.</p>
       <h2>Base legal</h2>
@@ -1218,7 +1216,7 @@ footer{background:var(--bg);padding:2.5rem 0 1.5rem;border-top:1px solid var(--l
       <p>No cedemos tus datos a terceros, salvo obligación legal. La web está alojada en Cloudflare (Cloudflare, Inc.), que puede tratar datos técnicos de conexión, como la dirección IP, solo para servir la página y protegerla, con las garantías previstas en la normativa para transferencias internacionales.</p>
       <p>Si decides cargar el mapa de Google, Google recibirá datos de tu navegación según su propia política de privacidad, y puede transferirlos fuera de la Unión Europea con las garantías previstas en la normativa, como el Marco de Privacidad de Datos UE-EE. UU. Más detalles en la <a href="#/cookies">política de cookies</a>.</p>
       <h2>Tus derechos</h2>
-      <p>Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad escribiendo a <a href="mailto:nellymosteiro69@gmail.com">nellymosteiro69@gmail.com</a> o en nuestro local, indicando qué derecho quieres ejercer.</p>
+      <p>Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad en nuestro local o llamando al 633 247 464, indicando qué derecho quieres ejercer.</p>
       <p>Si consideras que no hemos tratado bien tus datos, puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" target="_blank" rel="noopener">www.aepd.es</a>).</p>
     </div>
   </section>
@@ -1248,7 +1246,7 @@ footer{background:var(--bg);padding:2.5rem 0 1.5rem;border-top:1px solid var(--l
       <p>Puedes cambiar tu elección cuando quieras con este botón o con el enlace «Configurar cookies» del pie de página: los mapas volverán a quedar bloqueados y verás de nuevo el aviso.</p>
       <p><button class="btn btn-line" type="button" data-cookie-reset>Cambiar mi elección</button></p>
       <p>También puedes borrar o bloquear las cookies desde la configuración de tu navegador (Chrome, Safari, Firefox o Edge).</p>
-      <p>Para cualquier duda, escríbenos a <a href="mailto:nellymosteiro69@gmail.com">nellymosteiro69@gmail.com</a>.</p>
+      <p>Para cualquier duda, llámanos al 633 247 464.</p>
     </div>
   </section>
 </div>
@@ -1272,7 +1270,6 @@ footer{background:var(--bg);padding:2.5rem 0 1.5rem;border-top:1px solid var(--l
       <a class="brand" href="#/" aria-label="D'Homes Peluquería, inicio"><b>D'HOMES</b><small>Peluquería</small></a>
       <div class="foot-contact">
         <a class="tel" href="tel:633247464"><svg class="i"><use href="#i-ph"/></svg>633 247 464</a>
-        <a href="mailto:nellymosteiro69@gmail.com"><svg class="i"><use href="#i-ml"/></svg>nellymosteiro69@gmail.com</a>
         <span><svg class="i"><use href="#i-pn"/></svg>Arzobispo Gelmírez, 7 Bajo, Vilagarcía de Arousa</span>
       </div>
       <div class="foot-map">
