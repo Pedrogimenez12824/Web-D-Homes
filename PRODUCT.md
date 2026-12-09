@@ -44,7 +44,7 @@ Peluquería de caballeros abierta desde 1998 (más de 25 años) en Vilagarcía, 
 
 ## Legal
 
-- Titular: D' Homes Peluquería. NIF pendiente (XXXXXX en la web). Domicilio: Calle Arzobispo Gelmírez, 7, 36600 Vilagarcía de Arousa (Pontevedra).
+- Titular: Manuela Mosteiro Louro (autónoma), nombre comercial D'Homes Peluquería. NIF 76862496S. Correo pendiente. Domicilio: Calle Arzobispo Gelmírez, 7, 36600 Vilagarcía de Arousa (Pontevedra).
 - Páginas: #/aviso-legal, #/privacidad, #/cookies. Sin analítica ni cookies propias; solo Google Maps tras permiso.
 
 ## Brand Commitments
