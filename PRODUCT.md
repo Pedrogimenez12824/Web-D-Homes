@@ -26,7 +26,7 @@ Peluquería de caballeros abierta desde 1998 (más de 25 años) en Vilagarcía, 
 
 - Cita previa solo por teléfono (no WhatsApp, no reservas online).
 - Horario de invierno (sep–may) y verano (jun–ago); la web calcula "abierto/cerrado ahora" con hora de Madrid.
-- Dirección: Arzobispo Gelmírez, 7 Bajo, 36600 Vilagarcía de Arousa (Pontevedra). Sin correo publicado: el personal de la dueña NO debe aparecer; pendiente crear uno de la peluquería (en las páginas legales pone "pendiente").
+- Dirección: Arzobispo Gelmírez, 7 Bajo, 36600 Vilagarcía de Arousa (Pontevedra). Correo de la peluquería: dhomespeluqueria@gmail.com (el personal de la dueña NO debe aparecer).
 
 ## Capabilities and Constraints
 
@@ -44,7 +44,7 @@ Peluquería de caballeros abierta desde 1998 (más de 25 años) en Vilagarcía, 
 
 ## Legal
 
-- Titular: Manuela Mosteiro Louro (autónoma), nombre comercial D'Homes Peluquería. NIF 76862496S. Correo pendiente. Domicilio: Calle Arzobispo Gelmírez, 7, 36600 Vilagarcía de Arousa (Pontevedra).
+- Titular: Manuela Mosteiro Louro (autónoma), nombre comercial D'Homes Peluquería. NIF 76862496S. Correo: dhomespeluqueria@gmail.com. Domicilio: Calle Arzobispo Gelmírez, 7, 36600 Vilagarcía de Arousa (Pontevedra).
 - Páginas: #/aviso-legal, #/privacidad, #/cookies. Sin analítica ni cookies propias; solo Google Maps tras permiso.
 
 ## Brand Commitments
