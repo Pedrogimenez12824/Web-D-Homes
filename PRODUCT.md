@@ -8,7 +8,7 @@ web
 
 ## Stack
 
-Static HTML/CSS/JS in `site/` (published folder): one `site/index.html` with inline styles and scripts, hash-based routing between pages, self-hosted fonts in `site/fonts/`, media in `site/media/`. While in preview, `site/robots.txt`, `site/_headers` and a robots meta block indexing (remove at launch). No build step. Google Maps only loads after the visitor clicks "Ver mapa" (consent stored in localStorage `dhomes-mapas`).
+Static HTML/CSS/JS in `site/` (published folder): one `site/index.html` with inline styles and scripts, hash-based routing between pages, self-hosted fonts in `site/fonts/`, media in `site/media/`. Live at https://dhomespeluqueria.com (indexable; `site/robots.txt` allows all and points to `site/sitemap.xml`). No build step. Google Maps only loads after the visitor clicks "Ver mapa" (consent stored in localStorage `dhomes-mapas`).
 
 ## Users
 
@@ -39,7 +39,7 @@ Peluquería de caballeros abierta desde 1998 (más de 25 años) en Vilagarcía, 
 
 ## SEO
 
-- URL provisional en canonical, og:url, og:image y JSON-LD: `https://dhomes-peluqueria.pages.dev`. Al conectar el dominio: sustituirla en `site/index.html` y quitar noindex (meta robots, `site/robots.txt`, `site/_headers`).
+- Dominio: https://dhomespeluqueria.com (comprado en Cloudflare, dic. 2026). Canonical, og:url, og:image y JSON-LD usan este dominio. La web se publica desde Cloudflare Pages (proyecto dhomes-peluqueria).
 - Imagen para compartir: `site/media/compartir.jpg` (1200x630). Iconos: `site/apple-touch-icon.png`, `site/icon-512.png`, `site/site.webmanifest`.
 
 ## Legal
