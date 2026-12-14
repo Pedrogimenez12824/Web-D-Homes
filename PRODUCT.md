@@ -16,7 +16,7 @@ Vecinos de Vilagarcía de Arousa y alrededores que buscan peluquería de caballe
 
 ## Product Purpose
 
-Web de D'Homes Peluquería: que quien la visite confíe en el sitio y llame para pedir cita. Éxito = llamadas al móvil 633 247 464 y fijo 986 500 766 (añadido a petición del propietario en dic. 2026; los botones "Pedir cita" llaman al móvil) y visitas al local.
+Web de D'Homes Peluquería: que quien la visite confíe en el sitio y llame para pedir cita. Éxito = llamadas al móvil 633 247 464 y fijo 986 500 766 (añadido a petición del propietario en dic. 2026; los botones "Pedir cita" abren un panel para elegir móvil o fijo) y visitas al local.
 
 ## Positioning
 

@@ -658,6 +658,25 @@ footer{background:var(--bg);padding:2.5rem 0 1.5rem;border-top:1px solid var(--l
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
+/* Elegir número al pulsar "Pedir cita" */
+.callpick{position:fixed;inset:0;z-index:70;display:grid;align-items:end;justify-items:center}
+.cp-back{position:absolute;inset:0;background:rgba(10,3,3,.62);opacity:0;transition:opacity .22s ease}
+.cp-box{position:relative;width:min(420px,100%);display:grid;gap:.6rem;padding:1.4rem 1.1rem calc(1rem + env(safe-area-inset-bottom,0px));background:var(--surface);border:1px solid var(--line-2);border-bottom:0;border-radius:20px 20px 0 0;box-shadow:var(--shadow);transform:translateY(100%);transition:transform .34s var(--ease-out)}
+.callpick.open .cp-back{opacity:1}
+.callpick.open .cp-box{transform:none;opacity:1}
+@media(min-width:640px){
+  .callpick{align-items:center;padding:1rem}
+  .cp-box{border-bottom:1px solid var(--line-2);border-radius:20px;padding:1.5rem 1.3rem 1rem;opacity:0;transform:translateY(10px) scale(.97);transition:transform .26s var(--ease-out),opacity .2s ease}
+}
+.cp-t{margin:0 0 .35rem;text-align:center;font-family:var(--display);font-size:1.4rem;color:var(--ink)}
+.cp-opt{display:flex;align-items:center;gap:.9rem;min-height:64px;padding:.8rem 1rem;border:1px solid var(--line-2);border-radius:14px;text-decoration:none;color:var(--ink);background:rgba(0,0,0,.15);transition:border-color .2s ease,background .2s ease,transform .16s var(--ease-out)}
+.cp-opt:hover,.cp-opt:focus-visible{border-color:var(--gold);background:rgba(216,189,134,.08)}
+.cp-opt:active{transform:scale(.98)}
+.cp-opt svg{width:22px;height:22px;color:var(--gold);flex:none}
+.cp-opt small{display:block;font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:.1rem}
+.cp-opt b{font-weight:500;font-size:1.3rem;letter-spacing:.02em}
+.cp-cancel{min-height:48px;border:0;background:none;color:var(--ink-2);font:500 1rem var(--sans);cursor:pointer}
+@media(prefers-reduced-motion:reduce){.cp-box,.cp-back{transition:none}}
 </style>
 <script type="application/ld+json">
 {
@@ -1298,6 +1317,16 @@ footer{background:var(--bg);padding:2.5rem 0 1.5rem;border-top:1px solid var(--l
   <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=Arzobispo+Gelm%C3%ADrez+7+Vilagarc%C3%ADa+de+Arousa" target="_blank" rel="noopener"><svg class="i"><use href="#i-pn"/></svg>Cómo llegar</a>
 </div>
 
+<div class="callpick" id="callpick" hidden>
+  <div class="cp-back" data-close></div>
+  <div class="cp-box" role="dialog" aria-modal="true" aria-labelledby="cp-t">
+    <p class="cp-t" id="cp-t">¿A qué número quieres llamar?</p>
+    <a class="cp-opt" href="tel:633247464"><svg class="i"><use href="#i-ph"/></svg><span><small>Móvil</small><b>633 247 464</b></span></a>
+    <a class="cp-opt" href="tel:986500766"><svg class="i"><use href="#i-ph"/></svg><span><small>Teléfono fijo</small><b>986 500 766</b></span></a>
+    <button type="button" class="cp-cancel" data-close>Cancelar</button>
+  </div>
+</div>
+
 <script>
 (function(){
   var b=document.getElementById('burger'),n=document.getElementById('menu'),pages=document.querySelectorAll('.page'),links=document.querySelectorAll('#menu a[href^="#/"], .nav a');
@@ -1609,6 +1638,18 @@ footer{background:var(--bg);padding:2.5rem 0 1.5rem;border-top:1px solid var(--l
       requestAnimationFrame(function(){var y=Math.min(window.scrollY,700);hm.style.transform='translateY('+(y*-.06).toFixed(1)+'px)';tick=false});
     },{passive:true});
   }
+})();
+
+// "Pedir cita": elegir móvil o fijo
+(function(){
+  var cp=document.getElementById('callpick');if(!cp)return;
+  var last,t;
+  function open(e){e.preventDefault();last=e.currentTarget;clearTimeout(t);cp.hidden=false;void cp.offsetWidth;cp.classList.add('open');document.body.style.overflow='hidden';cp.querySelector('.cp-opt').focus({preventScroll:true})}
+  function close(){if(cp.hidden)return;cp.classList.remove('open');document.body.style.overflow='';t=setTimeout(function(){cp.hidden=true},340);if(last)last.focus({preventScroll:true})}
+  document.querySelectorAll('a.btn-cta[href^="tel:"]').forEach(function(a){a.addEventListener('click',open)});
+  cp.querySelectorAll('[data-close]').forEach(function(b){b.addEventListener('click',close)});
+  cp.querySelectorAll('.cp-opt').forEach(function(a){a.addEventListener('click',function(){setTimeout(close,400)})});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
 })();
 </script>
 </body>
